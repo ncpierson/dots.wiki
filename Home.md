@@ -10,4 +10,4 @@ Clone Dots:
 
 Get Vundle:
 
-`vcsh vim submodule update --init`
+`vcsh dots submodule update --init`
